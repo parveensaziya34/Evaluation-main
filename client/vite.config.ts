@@ -8,6 +8,7 @@ const server = process.env.VITE_PROXY_TARGET || 'http://localhost:5050';
 export default defineConfig({
 	plugins: [react()],
 	resolve: { alias: { "~": path.resolve(__dirname, "src") } },
+	preview: { allowedHosts: true },
 	server: {
 		port: 5173,
 		proxy: {
